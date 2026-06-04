@@ -1,0 +1,98 @@
+Listado de rutas de carpetas para el volumen Datos
+El número de serie del volumen es 000000CC 8C46:533F
+G:.
+¦   .gitattributes
+¦   .gitignore
+¦   estructura_backend.txt
+¦   HELP.md
+¦   mvnw
+¦   mvnw.cmd
+¦   pom.xml
+¦   
++---.github
+¦   +---java-upgrade
+¦       ¦   .gitignore
+¦       ¦   
+¦       +---hooks
+¦           +---scripts
+¦                   recordToolUse.ps1
+¦                   recordToolUse.sh
+¦                   
++---.mvn
+¦   +---wrapper
+¦           maven-wrapper.properties
+¦           
++---config
+¦       CorsConfig.java
+¦       
++---controller
+¦       ProductController.java
+¦       ServiceTicketController.java
+¦       
++---dto
+¦   +---request
+¦   +---response
++---exception
++---model
+¦   +---entity
+¦   ¦       Product.java
+¦   ¦       ServiceTicket.java
+¦   ¦       
+¦   +---enums
+¦           TicketStatus.java
+¦           
++---repository
+¦       ProductRepository.java
+¦       ServiceTicketService.java
+¦       
++---security
+¦       JwtFilter.java
+¦       SecurityConfig.java
+¦       
++---service
+¦   ¦   ProductService.java
+¦   ¦   
+¦   +---impl
+¦           ProductServiceImpl.java
+¦           ServiceTicketServiceImpl.java
+¦           
++---src
+¦   +---main
+¦   ¦   +---java
+¦   ¦   ¦   +---com
+¦   ¦   ¦       +---arvianix
+¦   ¦   ¦           +---backend
+¦   ¦   ¦                   BackendApplication.java
+¦   ¦   ¦                   
+¦   ¦   +---resources
+¦   ¦       ¦   application.properties
+¦   ¦       ¦   
+¦   ¦       +---static
+¦   ¦       +---templates
+¦   +---test
+¦       +---java
+¦           +---com
+¦               +---arvianix
+¦                   +---backend
+¦                           BackendApplicationTests.java
+¦                           
++---target
+¦   +---classes
+¦   ¦   ¦   application.properties
+¦   ¦   ¦   
+¦   ¦   +---com
+¦   ¦       +---arvianix
+¦   ¦           +---backend
+¦   ¦                   BackendApplication.class
+¦   ¦                   
+¦   +---generated-sources
+¦   ¦   +---annotations
+¦   +---generated-test-sources
+¦   ¦   +---test-annotations
+¦   +---test-classes
+¦       +---com
+¦           +---arvianix
+¦               +---backend
+¦                       BackendApplicationTests.class
+¦                       
++---util
